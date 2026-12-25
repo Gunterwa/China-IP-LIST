@@ -4107,3 +4107,8 @@
 223.252.222.0/24
 223.255.236.0/22
 223.255.252.0/23
+facebook.com
+facebook.net
+fb.com
+fbcdn.net
+messenger.com
