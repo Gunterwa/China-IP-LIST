@@ -4107,5 +4107,13 @@
 223.252.222.0/24
 223.255.236.0/22
 223.255.252.0/23
-www.youtube.com
+googlevideo.com
+youtu.be
+youtube-nocookie.com
 youtube.com
+youtube.googleapis.com
+youtubeeducation.com
+youtubei.googleapis.com
+yt.be
+yt3.ggpht.com
+ytimg.com
